@@ -1,0 +1,39 @@
+# Hack United
+
+> Hack United is a student-led 501(c)(3) nonprofit (EIN 81-2908499) that runs United Hacks, a free, fully online hackathon held twice a year, usually in January and July, plus workshops and mentorship for students worldwide. Since August 2023 it has run 7 hackathons with 5,000+ participants from 50+ countries.
+
+Key facts:
+
+- Organization type: 501(c)(3) nonprofit, run by students. EIN 81-2908499.
+- Flagship event: United Hacks, a free three-day online hackathon. Open to anyone aged 13+, students and professionals, no experience required. Teams of 1 to 4.
+- Next event: United Hacks V8, January 8 to 10, 2027 (Eastern Time). Prize pool $25,000+. Register at https://unitedhacksv8.devpost.com/
+- Reach: 5,000+ hackathon participants across 7 events; 3,000+ Discord community members; participants from 50+ countries. "25,000+ engineers impacted" on the homepage counts hackathons, workshops, and Discord programming combined.
+- Judging: industry judges (including engineers from Oracle, Amazon, and Walmart) score creativity, technical complexity, practicality, design, and presentation.
+- United Fund: small grants of $50 to $500 that help student projects ship past the prototype.
+- Contact: humans@hackunited.org (general, judges, mentors, press), sponsors@hackunited.org (sponsorship).
+
+## Past hackathons
+
+- [United Hacks V1](https://unitedhacks23.devpost.com/): Aug 4 to 6, 2023. Mental Health theme. 400+ participants, 50+ projects.
+- [United Hacks V2](https://unitedhacksv2.devpost.com/): Jan 12 to 14, 2024. Resolutions theme. 400+ participants, 75+ projects.
+- [United Hacks V3](https://unitedhacksv3.devpost.com/): Sep 6 to 8, 2024. Communication theme ("Mini-Hacks" format). 150+ participants.
+- [United Hacks V4](https://unitedhacksv4.devpost.com/): Jan 17 to 19, 2025. Social Impact theme. 400+ participants, 80+ projects.
+- [United Hacks V5](https://unitedhacksv5.devpost.com/): Jul 11 to 13, 2025. Entertainment theme. 1,250+ participants, 200+ projects.
+- [United Hacks V6](https://unitedhacksv6.devpost.com/): Jan 16 to 18, 2026. Human Interaction theme. 1,200+ participants, 160+ projects.
+- [United Hacks V7](https://unitedhacksv7.devpost.com/): Jul 10 to 12, 2026. Sports theme plus a general track. 1,250+ participants.
+
+## Pages
+
+- [About Hack United](https://www.hackunited.org/about): mission, history, every edition with stats, and FAQ
+- [United Hacks V8](https://unitedhacks.hackunited.org/): schedule, rules, prizes, and FAQ for the January 2027 hackathon
+- [Sponsor a hackathon](https://www.hackunited.org/sponsors): sponsorship options
+- [Donate](https://www.hackunited.org/donate): support the nonprofit
+- [Team](https://www.hackunited.org/team): the student organizers
+- [Press](https://www.hackunited.org/press-release): media coverage
+
+## Optional
+
+- [Volunteer / organizer applications](https://www.hackunited.org/organizer)
+- [Blog](https://blog.hackunited.org/)
+- [Discord](https://discord.gg/YyPDpmDZke)
+- [Socials](https://www.hackunited.org/social)

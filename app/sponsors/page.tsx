@@ -1,5 +1,14 @@
+import type { Metadata } from "next";
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
+
+export const metadata: Metadata = {
+  title: "Sponsor a hackathon",
+  description:
+    "Sponsor United Hacks, Hack United's free online hackathon with 1,200+ participants per edition from 50+ countries. Contact sponsors@hackunited.org.",
+  alternates: { canonical: "/sponsors" },
+  openGraph: { title: "Sponsor a hackathon", description: "Sponsor United Hacks, Hack United's free online hackathon with 1,200+ participants per edition from 50+ countries. Contact sponsors@hackunited.org.", url: "/sponsors" },
+};
 
 export default function SponsorsPage() {
   return (

@@ -10,6 +10,7 @@ import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
 import MotionLayer from "@/components/motion-layer";
 import ClickSpark from "@/components/obsidian/click-spark";
+import { SITE_URL, organizationJsonLd } from "@/lib/structured-data";
 
 const sans = Bricolage_Grotesque({
   subsets: ["latin"],
@@ -28,18 +29,29 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hackunited.org"),
-  title: "Hack United",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Hack United | Free online hackathons for students (501(c)(3) nonprofit)",
+    template: "%s | Hack United",
+  },
   description:
-    "Hack United is a 501(c)(3) non-profit organization with a passion for programming and technology. Join our community of developers, participate in hackathons, and make an impact through code.",
-  keywords:
-    "hackathon, teen developers, programming, technology, non-profit, coding competitions, United Hacks",
+    "Hack United is a student-led 501(c)(3) nonprofit running free online hackathons and workshops. 7 United Hacks events since 2023, 5,000+ participants from 50+ countries. United Hacks V8 runs January 8 to 10, 2027.",
+  keywords: [
+    "Hack United",
+    "United Hacks",
+    "online hackathon",
+    "free hackathon for students",
+    "student hackathon",
+    "beginner hackathon",
+    "nonprofit hackathon",
+  ],
   authors: [{ name: "Hack United Team" }],
+  alternates: { canonical: "/" },
   openGraph: {
     title: "Hack United",
     description:
       "Join our community of young developers, participate in hackathons, and make an impact through code.",
-    url: "https://hackunited.org",
+    url: SITE_URL,
     siteName: "Hack United",
     images: [
       {
@@ -51,6 +63,13 @@ export const metadata: Metadata = {
     ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@hackunited_",
+    title: "Hack United",
+    description: "Free online hackathons and workshops for students, run by a student-led 501(c)(3) nonprofit.",
+    images: ["/images/hackunitedsplash.png"],
   },
   icons: [
     {
@@ -88,7 +107,10 @@ export default function RootLayout({
         <link rel="icon" type="image/png" sizes="32x32" href="/images/main-globe-icon.png" />
         <link rel="icon" type="image/png" sizes="16x16" href="/images/main-globe-icon.png" />
         <link rel="apple-touch-icon" sizes="180x180" href="/images/main-globe-icon.png" />
-        <link rel="manifest" href="/site.webmanifest" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
       </head>
       <body
         id="top"

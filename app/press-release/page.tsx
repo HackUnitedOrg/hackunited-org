@@ -1,5 +1,14 @@
+import type { Metadata } from "next";
 import NewsCarousel from "@/components/ui/news-carousel";
 import Image from "next/image";
+
+export const metadata: Metadata = {
+  title: "Press",
+  description:
+    "Press coverage and media resources for Hack United, the student-led nonprofit behind the United Hacks hackathons.",
+  alternates: { canonical: "/press-release" },
+  openGraph: { title: "Press", description: "Press coverage and media resources for Hack United, the student-led nonprofit behind the United Hacks hackathons.", url: "/press-release" },
+};
 
 export default function PressRelease() {
   return (
