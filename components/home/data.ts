@@ -179,7 +179,7 @@ export const hackathons: Hackathon[] = [
     date: "January 17 - January 19, 2025",
     theme: "Social Impact Theme",
     description:
-      "Our most recent hackathon focused on social impact solutions, bringing together 400+ participants to tackle real-world challenges with industry professional judges.",
+      "Our fourth hackathon focused on social impact solutions, bringing together 400+ participants to tackle real-world challenges with industry professional judges.",
     stats: [
       { value: "400+", label: "Participants" },
       { value: "80+", label: "Projects" },
