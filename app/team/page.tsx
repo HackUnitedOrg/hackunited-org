@@ -21,10 +21,10 @@ const executiveTeam: TeamMember[] = [
   },
   {
     name: "Akshay K.",
-    position: "Chief Operations Officer",
+    position: "President",
     image: "/images/team-images/akshay.png",
     blurb:
-      "As Chief Operating Officer, Akshay ensures Hack United’s events run seamlessly from start to finish. With a sharp eye for logistics, scheduling, and process optimization, he’s the backbone of the organization’s operational success. Akshay thrives on turning ambitious plans into smooth, impactful experiences for participants worldwide.",
+      "As President, Akshay ensures Hack United’s events run seamlessly from start to finish. With a sharp eye for logistics, scheduling, and process optimization, he’s the backbone of the organization’s operational success. Akshay thrives on turning ambitious plans into smooth, impactful experiences for participants worldwide.",
   },
   {
     name: "Pranav A.",
@@ -54,7 +54,7 @@ const headsTeam: TeamMember[] = [
   },
   {
     name: "Fiona F.",
-    position: "Head of Marketing",
+    position: "Head of Partnerships",
     image: "/images/team-images/fiona.webp",
   },
   {
@@ -67,25 +67,9 @@ const headsTeam: TeamMember[] = [
     position: "Head of Human Resources",
     image: "/images/team-images/karthik.webp",
   },
-  {
-    name: "Danny",
-    position: "Head of Blog",
-    image:
-      "https://ui-avatars.com/api/?name=D&background=8B5CF6&color=fff&size=128",
-  },
-  {
-    name: "Alexa S.",
-    position: "Social Media Manager",
-    image: "/images/team-images/ALEXA_HEADSHOT.png",
-  },
 ];
 
 const membersTeam: TeamMember[] = [
-  {
-    name: "Avyakt",
-    position: "HR Associate",
-    image: "/images/team-images/Avyakt.png",
-  },
   {
     name: "Ritvik",
     position: "Outreach Associate",
